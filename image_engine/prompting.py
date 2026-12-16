@@ -13,6 +13,8 @@ STYLES = {
     "anime-bright": "anime style, bright soft daylight, clean lineart, pastel accents, balanced natural colors",
     "anime-moody": "anime style, moody low-key lighting, deep shadows, cinematic atmosphere, balanced colors",
     "anime-painterly": "anime style, soft painterly shading, delicate watercolor texture, gentle light, balanced colors",
+    "anime-neon": "anime style, night scene with glowing neon rim light, vivid cyan and magenta accents, cinematic, balanced skin tones",
+    "anime-cel": "anime key visual, crisp cel shading, bold clean lineart, flat vivid colors, sharp highlights",
     "candid": "candid smartphone snapshot, natural ambient light, realistic skin texture with visible pores, slightly imperfect framing, unedited, subtle film grain",
     "3d": "3D render, soft clay style, cute, studio lighting, isometric",
 }

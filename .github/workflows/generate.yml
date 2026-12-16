@@ -7,7 +7,7 @@ on:
     inputs:
       count:
         description: "1画風あたりの枚数"
-        default: "8"
+        default: "10"
       date:
         description: "YYYYMMDD（空なら今日・JST）"
         default: ""
@@ -25,7 +25,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        arm: [anime-bright, anime-moody, anime-painterly]
+        arm: [anime-bright, anime-moody, anime-painterly, anime-neon, anime-cel]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,7 +45,7 @@ jobs:
         run: |
           PRUNE=0; [ "${{ matrix.arm }}" = "anime-bright" ] && PRUNE=10
           python -m image_engine.batch --arm ${{ matrix.arm }} \
-            --count "${{ github.event.inputs.count || '8' }}" \
+            --count "${{ github.event.inputs.count || '10' }}" \
             ${{ github.event.inputs.date && format('--date {0}', github.event.inputs.date) || '' }} \
             --prune-days $PRUNE
       - name: Commit
