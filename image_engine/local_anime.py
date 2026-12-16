@@ -15,7 +15,7 @@ DEFAULTS = {
     "guidance": 1.0,
     "eta": 0.3,
     "base": 640,
-    "prefix": "masterpiece, best quality, highly detailed, beautiful anime illustration",
+    "prefix": "masterpiece, best quality, highly detailed, beautiful anime illustration, modest outfit, high neckline",
     "negative": ("worst quality, low quality, normal quality, jpeg artifacts, lowres, blurry, bad anatomy, "
                  "bad hands, extra fingers, deformed face, bad eyes, asymmetrical eyes, monochrome, color cast, "
                  "oversaturated, cleavage, revealing clothes, bare legs, child, signature, watermark, text"),
