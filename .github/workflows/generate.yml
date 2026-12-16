@@ -1,0 +1,62 @@
+name: Generate daily images
+
+on:
+  schedule:
+    - cron: "11 19 * * *"   # 04:11 JST
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "1画風あたりの枚数"
+        default: "6"
+      date:
+        description: "YYYYMMDD（空なら今日・JST）"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-${{ github.event.inputs.date || 'today' }}
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        arm: [anime-bright, anime-moody, anime-painterly]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/upscale
+          key: models-local-anime-v1
+      - name: Install
+        run: |
+          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+      - name: Generate
+        run: |
+          PRUNE=0; [ "${{ matrix.arm }}" = "anime-bright" ] && PRUNE=10
+          python -m image_engine.batch --arm ${{ matrix.arm }} \
+            --count "${{ github.event.inputs.count || '6' }}" \
+            ${{ github.event.inputs.date && format('--date {0}', github.event.inputs.date) || '' }} \
+            --prune-days $PRUNE
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A images
+          git diff --cached --quiet && exit 0
+          git commit -m "Images ${{ matrix.arm }} $(TZ=Asia/Tokyo date +%F)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q && git push -q && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
