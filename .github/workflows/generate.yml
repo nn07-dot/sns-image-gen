@@ -25,7 +25,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        arm: [anime-bright, anime-moody, anime-painterly, anime-neon, anime-cel]
+        arm: [anime-bright, anime-moody, anime-painterly, anime-neon, anime-twilight]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
