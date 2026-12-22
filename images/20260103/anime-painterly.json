@@ -1,0 +1,50 @@
+[
+ {
+  "file": "images/20260103/anime-painterly-hatsumode-1973003501.jpg",
+  "arm": "anime-painterly",
+  "theme": "hatsumode",
+  "seed": 1973003501,
+  "prompt": "anime illustration of an original adult woman character in her twenties, calm expression, lavender hair with black tips, hair in twin tails, green eyes, black furisode kimono with red camellia patterns and a fur stole, black beret, close-up portrait, looking away, standing at a shrine gate with lanterns on a snowy New Year's night, moonlight, purple and black color palette, anime style, soft painterly shading, delicate watercolor texture, gentle light, balanced colors, no text, no letters, no watermark, no logo",
+  "attrs": {
+   "hair_color": "lavender",
+   "hair_accent": "black_tips",
+   "hairstyle": "twin_tails",
+   "eye_color": "green",
+   "outfit": "furisode",
+   "accessory": "beret",
+   "expression": "calm",
+   "framing": "closeup",
+   "gaze": "away",
+   "lighting": "moon",
+   "palette": "purple"
+  },
+  "caption": "初詣。今年もよろしくお願いします。\nNew Year's shrine visit.\n\n#イラスト #AIイラスト #初詣 #AIart",
+  "alt": "anime illustration of an original adult woman character in her twenties, calm expression, lavender hair with black tips, hair in twin tails, green eyes, black furisode kimono with red camellia patterns and a fur stole, black beret, close-up portrait, looking away, standing at a shrine gate with lanterns on a snowy New Year's night, moonlight, purple and black color palette",
+  "width": 1080,
+  "height": 1350
+ },
+ {
+  "file": "images/20260103/anime-painterly-clock-tower-695042938.jpg",
+  "arm": "anime-painterly",
+  "theme": "clock-tower",
+  "seed": 695042938,
+  "prompt": "anime illustration of an original adult woman character in her twenties, sleepy eyes, black hair with pink inner color, hair in a low ponytail, violet eyes, oversized knit sweater and a long skirt, round glasses, upper body, looking away, standing on a balcony of an old clock tower overlooking a city, neon light at night, black and crimson color palette, anime style, soft painterly shading, delicate watercolor texture, gentle light, balanced colors, no text, no letters, no watermark, no logo",
+  "attrs": {
+   "hair_color": "black",
+   "hair_accent": "pink_inner",
+   "hairstyle": "ponytail",
+   "eye_color": "purple",
+   "outfit": "knit",
+   "accessory": "glasses",
+   "expression": "sleepy",
+   "framing": "upper",
+   "gaze": "away",
+   "lighting": "neon",
+   "palette": "black_red"
+  },
+  "caption": "時計塔から見た街。\nThe city from the clock tower.\n\n#イラスト #AIイラスト #ファンタジー #AIart",
+  "alt": "anime illustration of an original adult woman character in her twenties, sleepy eyes, black hair with pink inner color, hair in a low ponytail, violet eyes, oversized knit sweater and a long skirt, round glasses, upper body, looking away, standing on a balcony of an old clock tower overlooking a city, neon light at night, black and crimson color palette",
+  "width": 1080,
+  "height": 1350
+ }
+]
