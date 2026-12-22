@@ -13,6 +13,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from .compose import compose
 from .local_anime import LocalAnime
 from .prompting import build_prompt
 
@@ -71,13 +72,14 @@ def main(argv=None):
     for i in range(args.count):
         theme = pool[i % len(pool)]
         seed = rng.randrange(1, 2**31)
-        prompt = build_prompt(theme["subject"], args.arm)
+        subject, attrs = compose(theme, rng)
+        prompt = build_prompt(subject, args.arm)
         t0 = time.time()
         raw, _ = backend.generate(prompt, SIZE[0], SIZE[1], seed)
         name = f"{args.arm}-{theme['id']}-{seed}.jpg"
         (out / name).write_bytes(to_jpeg(raw, SIZE))
         items.append({"file": f"images/{day}/{name}", "arm": args.arm, "theme": theme["id"], "seed": seed,
-                      "prompt": prompt, "caption": theme["caption"], "alt": theme.get("alt", theme["subject"]),
+                      "prompt": prompt, "attrs": attrs, "caption": theme["caption"], "alt": theme.get("alt", subject),
                       "width": SIZE[0], "height": SIZE[1]})
         manifest_path.write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"[{i + 1}/{args.count}] {name}  {time.time() - t0:.0f}秒", flush=True)
