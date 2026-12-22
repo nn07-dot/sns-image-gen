@@ -1,0 +1,50 @@
+[
+ {
+  "file": "images/20260103/anime-twilight-moonlit-balcony-47752140.jpg",
+  "arm": "anime-twilight",
+  "theme": "moonlit-balcony",
+  "seed": 47752140,
+  "prompt": "anime illustration of an original adult woman character in her twenties, melancholic expression, pastel pink hair with red streaks, hair in twin tails, heterochromia, one red eye and one blue eye, classical lolita dress with long sleeves and a high collar, small flowers in her hair, close-up portrait, looking down, standing on a castle balcony under a huge full moon, neon light at night, black and crimson color palette, anime style, soft painterly shading, blue hour twilight glow, gentle neon accents, atmospheric, balanced skin tones, no text, no letters, no watermark, no logo",
+  "attrs": {
+   "hair_color": "pink",
+   "hair_accent": "red_streaks",
+   "hairstyle": "twin_tails",
+   "eye_color": "heterochromia",
+   "outfit": "lolita",
+   "accessory": "flower",
+   "expression": "melancholy",
+   "framing": "closeup",
+   "gaze": "down",
+   "lighting": "neon",
+   "palette": "black_red"
+  },
+  "caption": "満月の夜に。\nUnder the full moon.\n\n#イラスト #AIイラスト #ゴシック #AIart",
+  "alt": "anime illustration of an original adult woman character in her twenties, melancholic expression, pastel pink hair with red streaks, hair in twin tails, heterochromia, one red eye and one blue eye, classical lolita dress with long sleeves and a high collar, small flowers in her hair, close-up portrait, looking down, standing on a castle balcony under a huge full moon, neon light at night, black and crimson color palette",
+  "width": 1080,
+  "height": 1350
+ },
+ {
+  "file": "images/20260103/anime-twilight-flower-shop-152680280.jpg",
+  "arm": "anime-twilight",
+  "theme": "flower-shop",
+  "seed": 152680280,
+  "prompt": "anime illustration of an original adult woman character in her twenties, calm expression, silver hair with pink inner color, hair in a half updo, red eyes, black military-style long coat with gold buttons, round glasses, close-up portrait, looking away, arranging bouquets in a small flower shop, neon light at night, soft pastel color palette, anime style, soft painterly shading, blue hour twilight glow, gentle neon accents, atmospheric, balanced skin tones, no text, no letters, no watermark, no logo",
+  "attrs": {
+   "hair_color": "silver",
+   "hair_accent": "pink_inner",
+   "hairstyle": "half_updo",
+   "eye_color": "red",
+   "outfit": "military",
+   "accessory": "glasses",
+   "expression": "calm",
+   "framing": "closeup",
+   "gaze": "away",
+   "lighting": "neon",
+   "palette": "pastel"
+  },
+  "caption": "花屋さんの朝。\nMorning at the flower shop.\n\n#イラスト #AIイラスト #花屋 #AIart",
+  "alt": "anime illustration of an original adult woman character in her twenties, calm expression, silver hair with pink inner color, hair in a half updo, red eyes, black military-style long coat with gold buttons, round glasses, close-up portrait, looking away, arranging bouquets in a small flower shop, neon light at night, soft pastel color palette",
+  "width": 1080,
+  "height": 1350
+ }
+]
