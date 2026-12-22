@@ -1,0 +1,50 @@
+[
+ {
+  "file": "images/20260103/anime-moody-aquarium-78788367.jpg",
+  "arm": "anime-moody",
+  "theme": "aquarium",
+  "seed": 78788367,
+  "prompt": "anime illustration of an original adult woman character in her twenties, slightly shy blush, lavender hair with blue inner color, hair in a low ponytail, blue eyes, black long coat with a lace collar, upper body, looking down, looking at jellyfish in a dark blue aquarium, warm candlelight, cool blue color palette, anime style, moody low-key lighting, deep shadows, cinematic atmosphere, balanced colors, no text, no letters, no watermark, no logo",
+  "attrs": {
+   "hair_color": "lavender",
+   "hair_accent": "blue_inner",
+   "hairstyle": "ponytail",
+   "eye_color": "blue",
+   "outfit": "coat",
+   "accessory": "none",
+   "expression": "shy",
+   "framing": "upper",
+   "gaze": "down",
+   "lighting": "candle",
+   "palette": "blue"
+  },
+  "caption": "クラゲを見ていると落ち着く。\nJellyfish are so calming.\n\n#イラスト #AIイラスト #AIart",
+  "alt": "anime illustration of an original adult woman character in her twenties, slightly shy blush, lavender hair with blue inner color, hair in a low ponytail, blue eyes, black long coat with a lace collar, upper body, looking down, looking at jellyfish in a dark blue aquarium, warm candlelight, cool blue color palette",
+  "width": 1080,
+  "height": 1350
+ },
+ {
+  "file": "images/20260103/anime-moody-cat-cafe-467930690.jpg",
+  "arm": "anime-moody",
+  "theme": "cat-cafe",
+  "seed": 467930690,
+  "prompt": "anime illustration of an original adult woman character in her twenties, calm expression, dark navy hair with blue inner color, hair in a low ponytail, green eyes, oversized black hoodie and long pleated skirt, black beret, three-quarter body shot, looking at viewer, holding a black cat in a cozy cat cafe, golden hour sunlight, purple and black color palette, anime style, moody low-key lighting, deep shadows, cinematic atmosphere, balanced colors, no text, no letters, no watermark, no logo",
+  "attrs": {
+   "hair_color": "navy",
+   "hair_accent": "blue_inner",
+   "hairstyle": "ponytail",
+   "eye_color": "green",
+   "outfit": "hoodie",
+   "accessory": "beret",
+   "expression": "calm",
+   "framing": "cowboy",
+   "gaze": "viewer",
+   "lighting": "golden",
+   "palette": "purple"
+  },
+  "caption": "黒猫とまったり。\nRelaxing with a black cat.\n\n#イラスト #AIイラスト #猫 #AIart",
+  "alt": "anime illustration of an original adult woman character in her twenties, calm expression, dark navy hair with blue inner color, hair in a low ponytail, green eyes, oversized black hoodie and long pleated skirt, black beret, three-quarter body shot, looking at viewer, holding a black cat in a cozy cat cafe, golden hour sunlight, purple and black color palette",
+  "width": 1080,
+  "height": 1350
+ }
+]
