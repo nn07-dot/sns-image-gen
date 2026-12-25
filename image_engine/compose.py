@@ -83,12 +83,27 @@ NIGHT = {"neon-crosswalk", "library-night", "station-platform", "winter-lights",
 NIGHT_LIGHTS = ["blue_hour", "neon", "candle", "moon"]
 
 
+# 作る段階での出やすさ（1.0が標準）。投稿側の学習結果を見て毎日の見直しで調整する。
+# 反応の良い値を多めに作り、悪い値も少しは作り続けて（0にしない）学び直せるようにする。
+# 12/25 時点（各10件以上）：銀髪+31% 白髪+23% ロリータ+27% 青い目+24% / 全身-20% オッドアイ-21% リボン-21%
+WEIGHTS = {
+    "hair_color": {"silver": 2.0, "white": 1.7},
+    "outfit": {"lolita": 1.8},
+    "eye_color": {"blue": 1.7, "heterochromia": 0.5},
+    "framing": {"closeup": 1.5, "full": 0.5},
+    "accessory": {"ribbon": 0.5},
+    "hairstyle": {"wolf_cut": 0.6},
+    "expression": {"sleepy": 0.5},
+}
+
+
 def compose(theme, rng=random):
     """theme["scene"] を使って、キャラクターの属性を組み合わせたプロンプトを作る。"""
     attrs, text = {}, {}
     for slot, values in ATTRS.items():
         keys = NIGHT_LIGHTS if slot == "lighting" and theme["id"] in NIGHT else list(values)
-        key = rng.choice(keys)
+        wts = [WEIGHTS.get(slot, {}).get(k, 1.0) for k in keys]
+        key = rng.choices(keys, weights=wts)[0]
         attrs[slot], text[slot] = key, values[key]
     for slot, (key, phrase) in FIXED.get(theme["id"], {}).items():
         attrs[slot], text[slot] = key, phrase
