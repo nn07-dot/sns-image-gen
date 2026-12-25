@@ -1,0 +1,52 @@
+[
+ {
+  "file": "images/20260104/anime-twilight-neon-alley-2087809867.jpg",
+  "arm": "anime-twilight",
+  "theme": "neon-alley",
+  "seed": 2087809867,
+  "prompt": "anime illustration of an original adult woman character in her twenties, confident smirk, pastel pink hair, hair in twin tails, blue eyes, black military-style long coat with gold buttons, black lace choker, close-up portrait, looking down, standing in a narrow alley glowing with neon signs, blue hour twilight, black and crimson color palette, anime style, soft painterly shading, blue hour twilight glow, gentle neon accents, atmospheric, balanced skin tones, no text, no letters, no watermark, no logo",
+  "attrs": {
+   "hair_color": "pink",
+   "hair_accent": "none",
+   "hairstyle": "twin_tails",
+   "eye_color": "blue",
+   "outfit": "military",
+   "accessory": "choker",
+   "expression": "smirk",
+   "framing": "closeup",
+   "gaze": "down",
+   "lighting": "blue_hour",
+   "palette": "black_red"
+  },
+  "faces": 1,
+  "caption": "ネオンの路地裏。\nNeon-lit back alley.\n\n#イラスト #AIイラスト #サイバーパンク #AIart",
+  "alt": "anime illustration of an original adult woman character in her twenties, confident smirk, pastel pink hair, hair in twin tails, blue eyes, black military-style long coat with gold buttons, black lace choker, close-up portrait, looking down, standing in a narrow alley glowing with neon signs, blue hour twilight, black and crimson color palette",
+  "width": 1080,
+  "height": 1350
+ },
+ {
+  "file": "images/20260104/anime-twilight-rainy-umbrella-1324586404.jpg",
+  "arm": "anime-twilight",
+  "theme": "rainy-umbrella",
+  "seed": 1324586404,
+  "prompt": "anime illustration of an original adult woman character in her twenties, slightly shy blush, chestnut brown hair with pink inner color, long wavy hair, blue eyes, elegant black gothic dress with lace and long sleeves, black beret, full body, looking down, holding a transparent umbrella on a rainy city street, golden hour sunlight, warm amber color palette, anime style, soft painterly shading, blue hour twilight glow, gentle neon accents, atmospheric, balanced skin tones, no text, no letters, no watermark, no logo",
+  "attrs": {
+   "hair_color": "chestnut",
+   "hair_accent": "pink_inner",
+   "hairstyle": "long_wavy",
+   "eye_color": "blue",
+   "outfit": "gothic_dress",
+   "accessory": "beret",
+   "expression": "shy",
+   "framing": "full",
+   "gaze": "down",
+   "lighting": "golden",
+   "palette": "warm"
+  },
+  "faces": 2,
+  "caption": "雨の日の帰り道。\nWalking home in the rain.\n\n#イラスト #AIイラスト #AIart",
+  "alt": "anime illustration of an original adult woman character in her twenties, slightly shy blush, chestnut brown hair with pink inner color, long wavy hair, blue eyes, elegant black gothic dress with lace and long sleeves, black beret, full body, looking down, holding a transparent umbrella on a rainy city street, golden hour sunlight, warm amber color palette",
+  "width": 1080,
+  "height": 1350
+ }
+]
