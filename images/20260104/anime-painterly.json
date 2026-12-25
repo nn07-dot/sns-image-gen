@@ -1,0 +1,52 @@
+[
+ {
+  "file": "images/20260104/anime-painterly-lantern-forest-702618396.jpg",
+  "arm": "anime-painterly",
+  "theme": "lantern-forest",
+  "seed": 702618396,
+  "prompt": "anime illustration of an original adult woman character in her twenties, slightly shy blush, lavender hair, hair in twin tails, red eyes, black long coat with a lace collar, headphones around her neck, close-up portrait, looking down, walking through a misty forest lit by floating lanterns, blue hour twilight, cool blue color palette, anime style, soft painterly shading, delicate watercolor texture, gentle light, balanced colors, no text, no letters, no watermark, no logo",
+  "attrs": {
+   "hair_color": "lavender",
+   "hair_accent": "none",
+   "hairstyle": "twin_tails",
+   "eye_color": "red",
+   "outfit": "coat",
+   "accessory": "headphones",
+   "expression": "shy",
+   "framing": "closeup",
+   "gaze": "down",
+   "lighting": "blue_hour",
+   "palette": "blue"
+  },
+  "faces": 1,
+  "caption": "ランタンの森。\nThe forest of lanterns.\n\n#イラスト #AIイラスト #ファンタジー #AIart",
+  "alt": "anime illustration of an original adult woman character in her twenties, slightly shy blush, lavender hair, hair in twin tails, red eyes, black long coat with a lace collar, headphones around her neck, close-up portrait, looking down, walking through a misty forest lit by floating lanterns, blue hour twilight, cool blue color palette",
+  "width": 1080,
+  "height": 1350
+ },
+ {
+  "file": "images/20260104/anime-painterly-neon-alley-1565030321.jpg",
+  "arm": "anime-painterly",
+  "theme": "neon-alley",
+  "seed": 1565030321,
+  "prompt": "anime illustration of an original adult woman character in her twenties, slightly shy blush, silver hair with purple inner color, hair in a low ponytail, red eyes, classical lolita dress with long sleeves and a high collar, round glasses, close-up portrait, looking at viewer, standing in a narrow alley glowing with neon signs, neon light at night, soft pastel color palette, anime style, soft painterly shading, delicate watercolor texture, gentle light, balanced colors, no text, no letters, no watermark, no logo",
+  "attrs": {
+   "hair_color": "silver",
+   "hair_accent": "purple_inner",
+   "hairstyle": "ponytail",
+   "eye_color": "red",
+   "outfit": "lolita",
+   "accessory": "glasses",
+   "expression": "shy",
+   "framing": "closeup",
+   "gaze": "viewer",
+   "lighting": "neon",
+   "palette": "pastel"
+  },
+  "faces": 0,
+  "caption": "ネオンの路地裏。\nNeon-lit back alley.\n\n#イラスト #AIイラスト #サイバーパンク #AIart",
+  "alt": "anime illustration of an original adult woman character in her twenties, slightly shy blush, silver hair with purple inner color, hair in a low ponytail, red eyes, classical lolita dress with long sleeves and a high collar, round glasses, close-up portrait, looking at viewer, standing in a narrow alley glowing with neon signs, neon light at night, soft pastel color palette",
+  "width": 1080,
+  "height": 1350
+ }
+]
