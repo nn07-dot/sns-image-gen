@@ -74,12 +74,14 @@ class LocalAnime:
                      **kw).images[0].convert("RGB")
 
         after = None
+        self.last_faces = None
         if c["face_fix"]:
             refine = make_refiner(pipe, full_prompt, c["negative"], strength=c["face_strength"],
                                   guidance=c["guidance"], seed=seed, extra={"eta": c["eta"]})
 
             def after(big):
-                return fix_faces(big, refine)[0]
+                fixed, self.last_faces = fix_faces(big, refine)
+                return fixed
         final = finalize(image, (width, height), "anime", seed=seed, after_upscale=after)
         buf = io.BytesIO()
         final.save(buf, format="PNG")

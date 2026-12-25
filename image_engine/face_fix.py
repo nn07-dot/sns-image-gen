@@ -22,15 +22,26 @@ def _cascade():
     return cv2.CascadeClassifier(str(CASCADE_PATH))
 
 
-def detect_faces(img, min_ratio=0.04):
-    """PIL画像から顔の枠 (x, y, w, h) を大きい順に返す。"""
+def _detect(img, scale, scale_factor, min_neighbors):
     import cv2
     import numpy as np
-    gray = cv2.cvtColor(np.asarray(img.convert("RGB")), cv2.COLOR_RGB2GRAY)
-    gray = cv2.equalizeHist(gray)
-    m = max(16, int(min(img.size) * min_ratio))
-    faces = _cascade().detectMultiScale(gray, scaleFactor=1.08, minNeighbors=4, minSize=(m, m))
-    return sorted((tuple(int(v) for v in f) for f in faces), key=lambda f: -f[2] * f[3])
+    small = img.convert("RGB").resize((max(1, int(img.width * scale)), max(1, int(img.height * scale))))
+    gray = cv2.equalizeHist(cv2.cvtColor(np.asarray(small), cv2.COLOR_RGB2GRAY))
+    found = _cascade().detectMultiScale(gray, scaleFactor=scale_factor, minNeighbors=min_neighbors, minSize=(24, 24))
+    return [tuple(int(v / scale) for v in f) for f in found]
+
+
+def detect_faces(img, min_ratio=0.04):
+    """PIL画像から顔の枠 (x, y, w, h) を大きい順に返す。
+    まず厳しめの条件で探し、見つからなければゆるい条件で探し直す（見逃しが約3割→数%に減る）。
+    ゆるい条件では誤検出を避けるため、十分大きく、画像の上6割にある最大の1つだけを使う。"""
+    short = min(img.size)
+    faces = [f for f in _detect(img, 0.5, 1.08, 4) if max(f[2], f[3]) >= short * min_ratio]
+    if not faces:
+        loose = [f for f in _detect(img, 0.35, 1.05, 2)
+                 if max(f[2], f[3]) >= short * 0.08 and f[1] + f[3] / 2 < img.height * 0.6]
+        faces = sorted(loose, key=lambda f: -f[2] * f[3])[:1]
+    return sorted(faces, key=lambda f: -f[2] * f[3])
 
 
 def _square_box(face, size, expand=1.7):
@@ -50,10 +61,10 @@ def _feather_mask(side, border=0.18):
     return mask.filter(ImageFilter.GaussianBlur(side * border / 3))
 
 
-def fix_faces(img, refine, max_faces=2, work=512, max_side_ratio=0.45):
-    """refine(crop_512) -> crop_512 で顔を描き直した画像と、処理した顔の数を返す。
-    画像の短辺の max_side_ratio より大きく写った顔は、目が崩れにくく、描き直すと逆に
-    解像度が落ちるので対象外にする。"""
+def fix_faces(img, refine, max_faces=2, work=512, max_side_ratio=1.0):
+    """refine(crop) -> crop で顔を描き直した画像と、処理した顔の数を返す。
+    大きく写った顔（アップ）も目が崩れることがあるので対象にし、切り出しが大きいときは
+    768px で描き直して解像度を落としすぎないようにする。"""
     from PIL import Image
     out = img.copy()
     done = 0
@@ -62,7 +73,8 @@ def fix_faces(img, refine, max_faces=2, work=512, max_side_ratio=0.45):
         side = box[2] - box[0]
         if side > min(img.size) * max_side_ratio:
             continue
-        crop = out.crop(box).resize((work, work), Image.LANCZOS)
+        size = 768 if side > 640 else work
+        crop = out.crop(box).resize((size, size), Image.LANCZOS)
         fixed = refine(crop).resize((side, side), Image.LANCZOS)
         out.paste(fixed, box[:2], _feather_mask(side))
         done += 1

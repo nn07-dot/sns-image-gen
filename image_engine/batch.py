@@ -83,7 +83,7 @@ def main(argv=None):
         name = f"{args.arm}-{theme['id']}-{seed}.jpg"
         (out / name).write_bytes(to_jpeg(raw, SIZE))
         items.append({"file": f"images/{day}/{name}", "arm": args.arm, "theme": theme["id"], "seed": seed,
-                      "prompt": prompt, "attrs": attrs, "caption": theme["caption"], "alt": theme.get("alt", subject),
+                      "prompt": prompt, "attrs": attrs, "faces": backend.last_faces, "caption": theme["caption"], "alt": theme.get("alt", subject),
                       "width": SIZE[0], "height": SIZE[1]})
         manifest_path.write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"[{i + 1}/{args.count}] {name}  {time.time() - t0:.0f}秒", flush=True)
