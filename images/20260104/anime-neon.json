@@ -1,0 +1,52 @@
+[
+ {
+  "file": "images/20260104/anime-neon-neon-alley-706414036.jpg",
+  "arm": "anime-neon",
+  "theme": "neon-alley",
+  "seed": 706414036,
+  "prompt": "anime illustration of an original adult woman character in her twenties, melancholic expression, silver hair with red streaks, long wavy hair, blue eyes, white long-sleeve dress with a black ribbon, black beret, close-up portrait, looking down, standing in a narrow alley glowing with neon signs, blue hour twilight, cool blue color palette, anime style, night scene with glowing neon rim light, vivid cyan and magenta accents, cinematic, balanced skin tones, no text, no letters, no watermark, no logo",
+  "attrs": {
+   "hair_color": "silver",
+   "hair_accent": "red_streaks",
+   "hairstyle": "long_wavy",
+   "eye_color": "blue",
+   "outfit": "white_dress",
+   "accessory": "beret",
+   "expression": "melancholy",
+   "framing": "closeup",
+   "gaze": "down",
+   "lighting": "blue_hour",
+   "palette": "blue"
+  },
+  "faces": 2,
+  "caption": "ネオンの路地裏。\nNeon-lit back alley.\n\n#イラスト #AIイラスト #サイバーパンク #AIart",
+  "alt": "anime illustration of an original adult woman character in her twenties, melancholic expression, silver hair with red streaks, long wavy hair, blue eyes, white long-sleeve dress with a black ribbon, black beret, close-up portrait, looking down, standing in a narrow alley glowing with neon signs, blue hour twilight, cool blue color palette",
+  "width": 1080,
+  "height": 1350
+ },
+ {
+  "file": "images/20260104/anime-neon-lantern-forest-1285969914.jpg",
+  "arm": "anime-neon",
+  "theme": "lantern-forest",
+  "seed": 1285969914,
+  "prompt": "anime illustration of an original adult woman character in her twenties, gentle smile, black hair with purple inner color, hime cut hair with blunt bangs, violet eyes, black military-style long coat with gold buttons, three-quarter body shot, looking at viewer, walking through a misty forest lit by floating lanterns, warm candlelight, warm amber color palette, anime style, night scene with glowing neon rim light, vivid cyan and magenta accents, cinematic, balanced skin tones, no text, no letters, no watermark, no logo",
+  "attrs": {
+   "hair_color": "black",
+   "hair_accent": "purple_inner",
+   "hairstyle": "hime",
+   "eye_color": "purple",
+   "outfit": "military",
+   "accessory": "none",
+   "expression": "smile",
+   "framing": "cowboy",
+   "gaze": "viewer",
+   "lighting": "candle",
+   "palette": "warm"
+  },
+  "faces": 1,
+  "caption": "ランタンの森。\nThe forest of lanterns.\n\n#イラスト #AIイラスト #ファンタジー #AIart",
+  "alt": "anime illustration of an original adult woman character in her twenties, gentle smile, black hair with purple inner color, hime cut hair with blunt bangs, violet eyes, black military-style long coat with gold buttons, three-quarter body shot, looking at viewer, walking through a misty forest lit by floating lanterns, warm candlelight, warm amber color palette",
+  "width": 1080,
+  "height": 1350
+ }
+]
