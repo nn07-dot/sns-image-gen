@@ -83,27 +83,38 @@ NIGHT = {"neon-crosswalk", "library-night", "station-platform", "winter-lights",
 NIGHT_LIGHTS = ["blue_hour", "neon", "candle", "moon"]
 
 
-# 作る段階での出やすさ（1.0が標準）。投稿側の学習結果を見て毎日の見直しで調整する。
-# 反応の良い値を多めに作り、悪い値も少しは作り続けて（0にしない）学び直せるようにする。
-# 12/25 時点（各10件以上）：銀髪+31% 白髪+23% ロリータ+27% 青い目+24% / 全身-20% オッドアイ-21% リボン-21%
-WEIGHTS = {
-    "hair_color": {"silver": 2.0, "white": 1.7},
-    "outfit": {"lolita": 1.8},
-    "eye_color": {"blue": 1.7, "heterochromia": 0.5},
-    "framing": {"closeup": 1.5, "full": 0.5},
-    "accessory": {"ribbon": 0.5},
-    "hairstyle": {"wolf_cut": 0.6},
-    "expression": {"sleepy": 0.5},
-}
+EXPLORE = 0.25      # この割合は学習結果を無視して完全にランダムに選ぶ（新しい好みを見つけるため）
+PRIOR_SD = 0.3      # まだデータのない値の効果のばらつき
 
 
-def compose(theme, rng=random):
+def load_effects(path=None):
+    """投稿側が学習した「属性ごとの効果」（平均と不確かさ）。なければ空。"""
+    import json
+    from pathlib import Path
+    p = Path(path or Path(__file__).resolve().parent.parent / "learned" / "effects.json")
+    try:
+        return json.loads(p.read_text(encoding="utf-8")).get("effects", {})
+    except (OSError, ValueError):
+        return {}
+
+
+def pick(slot, keys, effects, rng=random):
+    """値を1つ選ぶ。75%は効果を不確かさ込みで1回ずつ引いて一番高いもの（トンプソン抽出）、25%はランダム。
+    件数の少ない値は不確かさが大きいので、ときどき勝って試される。"""
+    if not effects or rng.random() < EXPLORE:
+        return rng.choice(keys)
+    def draw(k):
+        e = effects.get(f"{slot}={k}")
+        return rng.gauss(e["mean"], e["sd"]) if e else rng.gauss(0.0, PRIOR_SD)
+    return max(keys, key=draw)
+
+
+def compose(theme, rng=random, effects=None):
     """theme["scene"] を使って、キャラクターの属性を組み合わせたプロンプトを作る。"""
     attrs, text = {}, {}
     for slot, values in ATTRS.items():
         keys = NIGHT_LIGHTS if slot == "lighting" and theme["id"] in NIGHT else list(values)
-        wts = [WEIGHTS.get(slot, {}).get(k, 1.0) for k in keys]
-        key = rng.choices(keys, weights=wts)[0]
+        key = pick(slot, keys, effects or {}, rng)
         attrs[slot], text[slot] = key, values[key]
     for slot, (key, phrase) in FIXED.get(theme["id"], {}).items():
         attrs[slot], text[slot] = key, phrase

@@ -13,7 +13,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from .compose import compose
+from .compose import compose, load_effects, pick
 from .local_anime import LocalAnime
 from .prompting import build_prompt
 
@@ -66,13 +66,17 @@ def main(argv=None):
 
     themes = json.loads((ROOT / "prompts" / "themes.json").read_text(encoding="utf-8"))
     rng = random.Random()
-    pool = themes[:]
-    rng.shuffle(pool)
+    effects = load_effects()
+    by_id = {t["id"]: t for t in themes}
+    used = []
     backend = LocalAnime()
     for i in range(args.count):
-        theme = pool[i % len(pool)]
+        # 場面も学習結果で選ぶ。同じ日の同じ画風で同じ場面は3回まで
+        ids = [k for k in by_id if used.count(k) < 3] or list(by_id)
+        theme = by_id[pick("theme", ids, effects, rng)]
+        used.append(theme["id"])
         seed = rng.randrange(1, 2**31)
-        subject, attrs = compose(theme, rng)
+        subject, attrs = compose(theme, rng, effects)
         prompt = build_prompt(subject, args.arm)
         t0 = time.time()
         raw, _ = backend.generate(prompt, SIZE[0], SIZE[1], seed)
