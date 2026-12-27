@@ -26,7 +26,7 @@ ATTRS = {
     },
     "eye_color": {
         "red": "red eyes", "purple": "violet eyes", "pink": "pink eyes", "gold": "golden eyes",
-        "blue": "blue eyes", "green": "green eyes", "silver": "silver eyes", "heterochromia": "heterochromia, one red eye and one blue eye",
+        "blue": "blue eyes", "green": "green eyes", "silver": "silver eyes", "aqua": "aqua eyes",
     },
     "outfit": {
         "gothic_dress": "elegant black gothic dress with lace and long sleeves",
