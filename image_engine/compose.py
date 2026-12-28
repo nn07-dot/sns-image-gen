@@ -47,7 +47,7 @@ ATTRS = {
     },
     "expression": {
         "smile": "gentle smile", "calm": "calm expression", "shy": "slightly shy blush",
-        "melancholy": "melancholic expression", "smirk": "confident smirk", "sleepy": "sleepy eyes",
+        "melancholy": "melancholic expression", "smirk": "confident smirk", "pout": "slight pout",
     },
     "framing": {
         "closeup": "close-up portrait", "upper": "upper body", "cowboy": "three-quarter body shot",
