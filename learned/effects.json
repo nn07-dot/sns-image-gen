@@ -1,600 +1,600 @@
 {
- "updated_at": "2027-01-01T11:23:18+00:00",
+ "updated_at": "2027-01-02T11:37:50+00:00",
  "effects": {
   "theme=neon-alley": {
-   "mean": 0.1907,
-   "sd": 0.1178,
-   "n": 41
+   "mean": 0.1903,
+   "sd": 0.1171,
+   "n": 43
   },
-  "hairstyle=hime": {
-   "mean": 0.1765,
-   "sd": 0.133,
-   "n": 53
+  "theme=rainy-umbrella": {
+   "mean": 0.1574,
+   "sd": 0.1364,
+   "n": 24
   },
-  "hair_color=navy": {
-   "mean": 0.1624,
-   "sd": 0.1608,
+  "accessory=headphones": {
+   "mean": 0.1285,
+   "sd": 0.1417,
+   "n": 33
+  },
+  "theme=library-night": {
+   "mean": 0.1258,
+   "sd": 0.1515,
+   "n": 17
+  },
+  "hair_color=red": {
+   "mean": 0.1212,
+   "sd": 0.1308,
+   "n": 48
+  },
+  "theme=konbini-night": {
+   "mean": 0.1207,
+   "sd": 0.1537,
+   "n": 14
+  },
+  "theme=cat-cafe": {
+   "mean": 0.1199,
+   "sd": 0.1481,
+   "n": 20
+  },
+  "theme=rainy-cafe": {
+   "mean": 0.1195,
+   "sd": 0.1392,
+   "n": 19
+  },
+  "theme=lantern-forest": {
+   "mean": 0.1166,
+   "sd": 0.147,
    "n": 20
   },
   "eye_color=silver": {
-   "mean": 0.1598,
-   "sd": 0.1544,
-   "n": 24
-  },
-  "theme=library-night": {
-   "mean": 0.1568,
-   "sd": 0.1652,
-   "n": 14
-  },
-  "theme=rainy-cafe": {
-   "mean": 0.1479,
-   "sd": 0.1529,
-   "n": 16
-  },
-  "theme=rainy-umbrella": {
-   "mean": 0.1317,
-   "sd": 0.1407,
-   "n": 22
-  },
-  "theme=moonlit-balcony": {
-   "mean": 0.1239,
-   "sd": 0.1448,
-   "n": 21
+   "mean": 0.1157,
+   "sd": 0.1396,
+   "n": 39
   },
   "palette=pink_black": {
-   "mean": 0.113,
-   "sd": 0.1493,
-   "n": 38
+   "mean": 0.1156,
+   "sd": 0.1418,
+   "n": 55
   },
-  "expression=shy": {
-   "mean": 0.1109,
-   "sd": 0.1306,
-   "n": 99
+  "theme=moonlit-balcony": {
+   "mean": 0.1099,
+   "sd": 0.1464,
+   "n": 21
   },
-  "theme=starry-hill": {
-   "mean": 0.0936,
-   "sd": 0.1632,
-   "n": 15
+  "hairstyle=hime": {
+   "mean": 0.1078,
+   "sd": 0.1267,
+   "n": 73
   },
-  "theme=aquarium": {
-   "mean": 0.0935,
-   "sd": 0.1787,
-   "n": 11
-  },
-  "palette=blue": {
-   "mean": 0.083,
-   "sd": 0.1387,
-   "n": 63
-  },
-  "arm=anime-twilight": {
-   "mean": 0.0829,
-   "sd": 0.1196,
-   "n": 94
-  },
-  "theme=cat-cafe": {
-   "mean": 0.0804,
-   "sd": 0.1467,
-   "n": 20
+  "arm=anime-moody": {
+   "mean": 0.1077,
+   "sd": 0.1237,
+   "n": 77
   },
   "outfit=jirai": {
-   "mean": 0.0794,
-   "sd": 0.123,
-   "n": 57
+   "mean": 0.1026,
+   "sd": 0.12,
+   "n": 62
+  },
+  "eye_color=blue": {
+   "mean": 0.0962,
+   "sd": 0.1235,
+   "n": 70
+  },
+  "outfit=furisode": {
+   "mean": 0.0919,
+   "sd": 0.2352,
+   "n": 6
+  },
+  "expression=calm": {
+   "mean": 0.0878,
+   "sd": 0.1418,
+   "n": 44
+  },
+  "hair_color=navy": {
+   "mean": 0.082,
+   "sd": 0.142,
+   "n": 33
+  },
+  "theme=autumn-park": {
+   "mean": 0.0733,
+   "sd": 0.1684,
+   "n": 13
+  },
+  "expression=shy": {
+   "mean": 0.0663,
+   "sd": 0.1274,
+   "n": 120
+  },
+  "theme=starry-hill": {
+   "mean": 0.0636,
+   "sd": 0.1561,
+   "n": 17
+  },
+  "arm=anime-twilight": {
+   "mean": 0.0621,
+   "sd": 0.1186,
+   "n": 103
+  },
+  "lighting=blue_hour": {
+   "mean": 0.0596,
+   "sd": 0.1366,
+   "n": 90
   },
   "outfit=hoodie": {
-   "mean": 0.0788,
-   "sd": 0.158,
-   "n": 20
-  },
-  "accessory=headphones": {
-   "mean": 0.0782,
-   "sd": 0.1508,
+   "mean": 0.0574,
+   "sd": 0.1506,
    "n": 24
   },
   "arm=anime-painterly": {
-   "mean": 0.0751,
-   "sd": 0.119,
-   "n": 90
-  },
-  "accessory=beret": {
-   "mean": 0.074,
-   "sd": 0.1343,
-   "n": 48
-  },
-  "accessory=flower": {
-   "mean": 0.0646,
-   "sd": 0.1567,
-   "n": 25
-  },
-  "lighting=blue_hour": {
-   "mean": 0.0633,
-   "sd": 0.14,
-   "n": 74
+   "mean": 0.0573,
+   "sd": 0.1167,
+   "n": 103
   },
   "theme=rooftop-sunset": {
-   "mean": 0.0591,
-   "sd": 0.2442,
+   "mean": 0.0572,
+   "sd": 0.2469,
    "n": 4
   },
-  "arm=anime-moody": {
-   "mean": 0.0586,
-   "sd": 0.1243,
-   "n": 73
-  },
   "framing=closeup": {
-   "mean": 0.0557,
-   "sd": 0.1515,
-   "n": 129
-  },
-  "hair_accent=purple_inner": {
-   "mean": 0.0531,
-   "sd": 0.1427,
-   "n": 57
-  },
-  "theme=tea-party": {
-   "mean": 0.0522,
-   "sd": 0.1785,
-   "n": 13
-  },
-  "hair_accent=black_tips": {
-   "mean": 0.0508,
-   "sd": 0.1416,
-   "n": 54
-  },
-  "lighting=day": {
-   "mean": 0.0507,
-   "sd": 0.1538,
-   "n": 31
-  },
-  "hair_color=red": {
-   "mean": 0.0503,
-   "sd": 0.1372,
-   "n": 40
-  },
-  "outfit=furisode": {
-   "mean": 0.0463,
-   "sd": 0.2543,
-   "n": 3
-  },
-  "theme=autumn-park": {
-   "mean": 0.0443,
-   "sd": 0.1666,
-   "n": 13
-  },
-  "theme=summer-festival": {
-   "mean": 0.0439,
-   "sd": 0.2223,
-   "n": 6
-  },
-  "eye_color=blue": {
-   "mean": 0.0421,
-   "sd": 0.1252,
-   "n": 65
-  },
-  "theme=lantern-forest": {
-   "mean": 0.0399,
-   "sd": 0.1505,
-   "n": 19
-  },
-  "eye_color=purple": {
-   "mean": 0.0393,
-   "sd": 0.1535,
-   "n": 25
-  },
-  "hair_color=black": {
-   "mean": 0.0391,
-   "sd": 0.1499,
-   "n": 25
-  },
-  "gaze=away": {
-   "mean": 0.0375,
-   "sd": 0.1575,
-   "n": 60
-  },
-  "expression=calm": {
-   "mean": 0.0338,
-   "sd": 0.1455,
-   "n": 39
-  },
-  "hairstyle=twin_tails": {
-   "mean": 0.0336,
-   "sd": 0.148,
-   "n": 34
-  },
-  "arm=anime-neon": {
-   "mean": 0.0335,
-   "sd": 0.1184,
-   "n": 90
-  },
-  "accessory=lace_band": {
-   "mean": 0.0334,
-   "sd": 0.1362,
-   "n": 47
-  },
-  "theme=station-platform": {
-   "mean": 0.0322,
-   "sd": 0.1427,
-   "n": 22
+   "mean": 0.0569,
+   "sd": 0.1496,
+   "n": 155
   },
   "theme=cafe-jirai": {
-   "mean": 0.0314,
-   "sd": 0.1784,
+   "mean": 0.0533,
+   "sd": 0.1809,
    "n": 11
   },
-  "hairstyle=long_wavy": {
-   "mean": 0.0314,
-   "sd": 0.1334,
-   "n": 50
-  },
-  "theme=sweets-shop": {
-   "mean": 0.028,
-   "sd": 0.1762,
-   "n": 12
-  },
-  "eye_color=gold": {
-   "mean": 0.0279,
-   "sd": 0.1382,
-   "n": 37
-  },
-  "expression=melancholy": {
-   "mean": 0.025,
-   "sd": 0.1481,
-   "n": 36
-  },
-  "outfit=white_dress": {
-   "mean": 0.0249,
-   "sd": 0.1434,
-   "n": 28
-  },
-  "theme=konbini-night": {
-   "mean": 0.0246,
-   "sd": 0.1722,
-   "n": 10
-  },
-  "lighting=golden": {
-   "mean": 0.0243,
-   "sd": 0.1518,
-   "n": 38
-  },
-  "arm=anime-cel": {
-   "mean": 0.0242,
-   "sd": 0.1934,
-   "n": 13
-  },
-  "outfit=gothic_dress": {
-   "mean": 0.0173,
-   "sd": 0.1652,
-   "n": 16
-  },
-  "expression=smirk": {
-   "mean": 0.0141,
-   "sd": 0.1403,
-   "n": 50
-  },
-  "hairstyle=wolf_cut": {
-   "mean": 0.0094,
-   "sd": 0.143,
-   "n": 33
-  },
-  "gaze=viewer": {
-   "mean": 0.0078,
-   "sd": 0.1559,
-   "n": 74
-  },
-  "theme=seaside-dusk": {
-   "mean": 0.0059,
-   "sd": 0.1767,
-   "n": 13
-  },
-  "hair_accent=pink_inner": {
-   "mean": 0.0053,
-   "sd": 0.1443,
-   "n": 49
-  },
-  "hair_color=blonde": {
-   "mean": 0.0052,
-   "sd": 0.155,
-   "n": 23
-  },
-  "theme=piano-room": {
-   "mean": 0.0026,
-   "sd": 0.1855,
-   "n": 11
-  },
-  "outfit=techwear": {
-   "mean": 0.0014,
-   "sd": 0.14,
-   "n": 33
-  },
-  "outfit=lolita": {
-   "mean": 0.0005,
-   "sd": 0.13,
-   "n": 49
-  },
-  "outfit=kimono": {
-   "mean": -0.0041,
-   "sd": 0.2407,
-   "n": 5
-  },
-  "eye_color=pink": {
-   "mean": -0.0041,
-   "sd": 0.1589,
-   "n": 23
-  },
-  "theme=candy-room": {
-   "mean": -0.0053,
-   "sd": 0.1488,
-   "n": 19
-  },
-  "lighting=candle": {
-   "mean": -0.0065,
-   "sd": 0.1615,
-   "n": 30
-  },
-  "theme=game-night": {
-   "mean": -0.0068,
-   "sd": 0.1619,
-   "n": 15
-  },
-  "palette=black_red": {
-   "mean": -0.008,
-   "sd": 0.1456,
-   "n": 53
-  },
-  "theme=neon-crosswalk": {
-   "mean": -0.0086,
-   "sd": 0.1838,
-   "n": 9
-  },
-  "hairstyle=ponytail": {
-   "mean": -0.011,
-   "sd": 0.1374,
-   "n": 48
-  },
-  "accessory=choker": {
-   "mean": -0.0136,
-   "sd": 0.142,
-   "n": 38
-  },
-  "outfit=military": {
-   "mean": -0.0178,
-   "sd": 0.1474,
-   "n": 26
-  },
-  "palette=warm": {
-   "mean": -0.019,
-   "sd": 0.1387,
-   "n": 71
-  },
-  "eye_color=aqua": {
-   "mean": -0.0197,
-   "sd": 0.1625,
-   "n": 18
-  },
-  "hair_color=white": {
-   "mean": -0.0231,
-   "sd": 0.1339,
-   "n": 48
-  },
-  "accessory=glasses": {
-   "mean": -0.0232,
-   "sd": 0.1339,
-   "n": 54
-  },
-  "hair_color=silver": {
-   "mean": -0.0251,
-   "sd": 0.1304,
-   "n": 63
-  },
-  "hair_color=lavender": {
-   "mean": -0.0256,
-   "sd": 0.1404,
-   "n": 39
-  },
-  "hair_accent=none": {
-   "mean": -0.0259,
-   "sd": 0.1385,
-   "n": 66
-  },
-  "framing=full": {
-   "mean": -0.0277,
-   "sd": 0.1623,
-   "n": 45
-  },
-  "arm=anime-bright": {
-   "mean": -0.0318,
-   "sd": 0.1229,
-   "n": 69
-  },
-  "outfit=coat": {
-   "mean": -0.0359,
-   "sd": 0.1377,
-   "n": 33
-  },
-  "hair_accent=blue_inner": {
-   "mean": -0.0372,
-   "sd": 0.1565,
-   "n": 30
-  },
-  "theme=hatsumode": {
-   "mean": -0.0379,
-   "sd": 0.2209,
+  "theme=summer-festival": {
+   "mean": 0.0509,
+   "sd": 0.2254,
    "n": 6
   },
-  "framing=upper": {
-   "mean": -0.0392,
-   "sd": 0.1592,
-   "n": 51
-  },
-  "theme=room-headphones": {
-   "mean": -0.0406,
-   "sd": 0.2529,
-   "n": 3
-  },
-  "framing=cowboy": {
-   "mean": -0.0424,
-   "sd": 0.1575,
-   "n": 65
-  },
-  "eye_color=green": {
-   "mean": -0.0434,
-   "sd": 0.133,
-   "n": 48
-  },
-  "gaze=over_shoulder": {
-   "mean": -0.0437,
-   "sd": 0.1521,
-   "n": 99
-  },
-  "hair_color=pink": {
-   "mean": -0.0512,
-   "sd": 0.1515,
-   "n": 24
-  },
-  "gaze=down": {
-   "mean": -0.0552,
-   "sd": 0.1577,
-   "n": 57
-  },
-  "theme=cherry-night": {
-   "mean": -0.0555,
-   "sd": 0.2127,
-   "n": 9
-  },
-  "hairstyle=bob": {
-   "mean": -0.0584,
-   "sd": 0.172,
-   "n": 15
-  },
-  "expression=smile": {
-   "mean": -0.059,
-   "sd": 0.1493,
-   "n": 37
-  },
-  "lighting=neon": {
-   "mean": -0.0689,
-   "sd": 0.1415,
+  "hair_accent=black_tips": {
+   "mean": 0.0494,
+   "sd": 0.139,
    "n": 61
   },
-  "theme=flower-shop": {
-   "mean": -0.0745,
-   "sd": 0.1794,
-   "n": 11
+  "expression=smirk": {
+   "mean": 0.0465,
+   "sd": 0.1378,
+   "n": 55
   },
-  "eye_color=red": {
-   "mean": -0.0748,
-   "sd": 0.1374,
-   "n": 38
+  "accessory=choker": {
+   "mean": 0.042,
+   "sd": 0.1396,
+   "n": 41
   },
-  "theme=planetarium": {
-   "mean": -0.0769,
-   "sd": 0.2243,
-   "n": 5
+  "hairstyle=long_wavy": {
+   "mean": 0.0373,
+   "sd": 0.1327,
+   "n": 54
   },
-  "theme=violin-church": {
-   "mean": -0.0855,
-   "sd": 0.2328,
-   "n": 5
-  },
-  "expression=pout": {
-   "mean": -0.0887,
-   "sd": 0.1749,
+  "arm=anime-cel": {
+   "mean": 0.0362,
+   "sd": 0.1966,
    "n": 13
   },
-  "expression=sleepy": {
-   "mean": -0.0896,
-   "sd": 0.1796,
-   "n": 16
+  "palette=black_red": {
+   "mean": 0.0334,
+   "sd": 0.1409,
+   "n": 60
   },
-  "palette=purple": {
-   "mean": -0.0914,
-   "sd": 0.1462,
-   "n": 43
-  },
-  "accessory=none": {
-   "mean": -0.0968,
-   "sd": 0.1527,
-   "n": 29
-  },
-  "hair_accent=red_streaks": {
-   "mean": -0.0996,
-   "sd": 0.1532,
-   "n": 34
-  },
-  "theme=night-train": {
-   "mean": -0.1011,
-   "sd": 0.1964,
-   "n": 9
-  },
-  "outfit=knit": {
-   "mean": -0.1026,
-   "sd": 0.1809,
-   "n": 12
-  },
-  "theme=clock-tower": {
-   "mean": -0.1043,
-   "sd": 0.1955,
-   "n": 9
-  },
-  "hairstyle=half_updo": {
-   "mean": -0.11,
-   "sd": 0.1415,
-   "n": 40
-  },
-  "lighting=moon": {
-   "mean": -0.1164,
-   "sd": 0.1422,
-   "n": 56
-  },
-  "hairstyle=long_straight": {
-   "mean": -0.1251,
-   "sd": 0.1677,
+  "theme=tea-party": {
+   "mean": 0.0323,
+   "sd": 0.1649,
    "n": 17
   },
-  "theme=bookstore": {
-   "mean": -0.1254,
-   "sd": 0.209,
-   "n": 7
+  "gaze=viewer": {
+   "mean": 0.0299,
+   "sd": 0.1532,
+   "n": 87
   },
-  "theme=rose-garden": {
-   "mean": -0.1283,
-   "sd": 0.1785,
-   "n": 11
+  "palette=blue": {
+   "mean": 0.0274,
+   "sd": 0.1367,
+   "n": 71
   },
-  "theme=winter-lights": {
-   "mean": -0.1291,
-   "sd": 0.1916,
-   "n": 8
+  "accessory=flower": {
+   "mean": 0.0265,
+   "sd": 0.1503,
+   "n": 29
   },
-  "palette=pastel": {
-   "mean": -0.1311,
-   "sd": 0.1615,
-   "n": 22
+  "arm=anime-neon": {
+   "mean": 0.0263,
+   "sd": 0.117,
+   "n": 100
   },
-  "outfit=high_collar": {
-   "mean": -0.1418,
-   "sd": 0.2025,
-   "n": 8
+  "hair_color=blonde": {
+   "mean": 0.0233,
+   "sd": 0.1522,
+   "n": 24
   },
-  "theme=snowy-street": {
-   "mean": -0.1603,
-   "sd": 0.1933,
+  "outfit=lolita": {
+   "mean": 0.0213,
+   "sd": 0.1283,
+   "n": 54
+  },
+  "eye_color=purple": {
+   "mean": 0.0211,
+   "sd": 0.142,
+   "n": 33
+  },
+  "hair_accent=purple_inner": {
+   "mean": 0.0208,
+   "sd": 0.1394,
+   "n": 69
+  },
+  "hair_color=black": {
+   "mean": 0.0206,
+   "sd": 0.1419,
+   "n": 32
+  },
+  "accessory=beret": {
+   "mean": 0.0194,
+   "sd": 0.1281,
+   "n": 59
+  },
+  "theme=aquarium": {
+   "mean": 0.0167,
+   "sd": 0.1674,
+   "n": 13
+  },
+  "hair_color=lavender": {
+   "mean": 0.0165,
+   "sd": 0.1388,
+   "n": 40
+  },
+  "lighting=day": {
+   "mean": 0.016,
+   "sd": 0.1527,
+   "n": 33
+  },
+  "theme=sweets-shop": {
+   "mean": 0.0149,
+   "sd": 0.1647,
+   "n": 14
+  },
+  "palette=warm": {
+   "mean": 0.0146,
+   "sd": 0.137,
+   "n": 76
+  },
+  "eye_color=gold": {
+   "mean": 0.0143,
+   "sd": 0.136,
+   "n": 41
+  },
+  "theme=candy-room": {
+   "mean": 0.009,
+   "sd": 0.1494,
+   "n": 19
+  },
+  "hairstyle=long_straight": {
+   "mean": 0.0077,
+   "sd": 0.1626,
+   "n": 19
+  },
+  "outfit=coat": {
+   "mean": 0.0056,
+   "sd": 0.1366,
+   "n": 35
+  },
+  "lighting=candle": {
+   "mean": 0.0044,
+   "sd": 0.1578,
+   "n": 34
+  },
+  "theme=neon-crosswalk": {
+   "mean": 0.0029,
+   "sd": 0.1675,
+   "n": 12
+  },
+  "framing=upper": {
+   "mean": -0.0008,
+   "sd": 0.1574,
+   "n": 56
+  },
+  "hair_accent=blue_inner": {
+   "mean": -0.0012,
+   "sd": 0.151,
+   "n": 34
+  },
+  "outfit=techwear": {
+   "mean": -0.0014,
+   "sd": 0.1326,
+   "n": 38
+  },
+  "hair_color=silver": {
+   "mean": -0.0018,
+   "sd": 0.129,
+   "n": 64
+  },
+  "theme=hatsumode": {
+   "mean": -0.004,
+   "sd": 0.2133,
    "n": 9
   },
-  "accessory=ribbon": {
-   "mean": -0.1701,
+  "gaze=away": {
+   "mean": -0.0054,
+   "sd": 0.1542,
+   "n": 75
+  },
+  "hairstyle=wolf_cut": {
+   "mean": -0.006,
+   "sd": 0.1419,
+   "n": 35
+  },
+  "accessory=lace_band": {
+   "mean": -0.0066,
+   "sd": 0.1317,
+   "n": 54
+  },
+  "theme=station-platform": {
+   "mean": -0.0075,
+   "sd": 0.1393,
+   "n": 24
+  },
+  "eye_color=aqua": {
+   "mean": -0.0076,
    "sd": 0.1574,
+   "n": 21
+  },
+  "hair_color=white": {
+   "mean": -0.0112,
+   "sd": 0.1315,
+   "n": 51
+  },
+  "expression=melancholy": {
+   "mean": -0.0142,
+   "sd": 0.1462,
+   "n": 39
+  },
+  "outfit=military": {
+   "mean": -0.0182,
+   "sd": 0.1442,
+   "n": 28
+  },
+  "outfit=gothic_dress": {
+   "mean": -0.0199,
+   "sd": 0.1541,
+   "n": 20
+  },
+  "hair_accent=pink_inner": {
+   "mean": -0.0208,
+   "sd": 0.1415,
+   "n": 57
+  },
+  "outfit=white_dress": {
+   "mean": -0.0245,
+   "sd": 0.1356,
+   "n": 34
+  },
+  "hairstyle=twin_tails": {
+   "mean": -0.0245,
+   "sd": 0.1413,
+   "n": 41
+  },
+  "theme=piano-room": {
+   "mean": -0.0246,
+   "sd": 0.1804,
+   "n": 12
+  },
+  "expression=pout": {
+   "mean": -0.0257,
+   "sd": 0.1652,
+   "n": 18
+  },
+  "theme=seaside-dusk": {
+   "mean": -0.0263,
+   "sd": 0.1723,
+   "n": 14
+  },
+  "hair_accent=none": {
+   "mean": -0.0272,
+   "sd": 0.1362,
+   "n": 74
+  },
+  "framing=cowboy": {
+   "mean": -0.03,
+   "sd": 0.1567,
+   "n": 68
+  },
+  "lighting=golden": {
+   "mean": -0.0301,
+   "sd": 0.1473,
+   "n": 43
+  },
+  "hair_color=pink": {
+   "mean": -0.0302,
+   "sd": 0.1457,
+   "n": 29
+  },
+  "theme=room-headphones": {
+   "mean": -0.0315,
+   "sd": 0.2553,
+   "n": 3
+  },
+  "gaze=over_shoulder": {
+   "mean": -0.0316,
+   "sd": 0.1512,
+   "n": 106
+  },
+  "arm=anime-bright": {
+   "mean": -0.0324,
+   "sd": 0.1216,
+   "n": 74
+  },
+  "hairstyle=ponytail": {
+   "mean": -0.0362,
+   "sd": 0.1365,
+   "n": 51
+  },
+  "accessory=glasses": {
+   "mean": -0.0379,
+   "sd": 0.1324,
+   "n": 57
+  },
+  "eye_color=red": {
+   "mean": -0.0386,
+   "sd": 0.1365,
+   "n": 39
+  },
+  "lighting=neon": {
+   "mean": -0.0405,
+   "sd": 0.14,
+   "n": 68
+  },
+  "hairstyle=bob": {
+   "mean": -0.0431,
+   "sd": 0.1645,
+   "n": 18
+  },
+  "gaze=down": {
+   "mean": -0.0475,
+   "sd": 0.1559,
+   "n": 63
+  },
+  "accessory=none": {
+   "mean": -0.0497,
+   "sd": 0.1469,
+   "n": 33
+  },
+  "eye_color=green": {
+   "mean": -0.0512,
+   "sd": 0.1321,
+   "n": 50
+  },
+  "theme=planetarium": {
+   "mean": -0.057,
+   "sd": 0.2262,
+   "n": 5
+  },
+  "lighting=moon": {
+   "mean": -0.0641,
+   "sd": 0.1405,
+   "n": 63
+  },
+  "eye_color=pink": {
+   "mean": -0.0643,
+   "sd": 0.1527,
+   "n": 26
+  },
+  "theme=winter-lights": {
+   "mean": -0.0673,
+   "sd": 0.1761,
+   "n": 10
+  },
+  "theme=clock-tower": {
+   "mean": -0.0706,
+   "sd": 0.1905,
+   "n": 10
+  },
+  "outfit=high_collar": {
+   "mean": -0.0752,
+   "sd": 0.1877,
+   "n": 10
+  },
+  "hair_accent=red_streaks": {
+   "mean": -0.0756,
+   "sd": 0.1507,
+   "n": 36
+  },
+  "theme=violin-church": {
+   "mean": -0.0798,
+   "sd": 0.2359,
+   "n": 5
+  },
+  "theme=night-train": {
+   "mean": -0.0808,
+   "sd": 0.1991,
+   "n": 9
+  },
+  "framing=full": {
+   "mean": -0.0808,
+   "sd": 0.1594,
+   "n": 52
+  },
+  "theme=flower-shop": {
+   "mean": -0.0824,
+   "sd": 0.1817,
+   "n": 11
+  },
+  "outfit=kimono": {
+   "mean": -0.0888,
+   "sd": 0.2311,
+   "n": 7
+  },
+  "hairstyle=half_updo": {
+   "mean": -0.0978,
+   "sd": 0.1421,
+   "n": 40
+  },
+  "expression=sleepy": {
+   "mean": -0.0993,
+   "sd": 0.1812,
+   "n": 16
+  },
+  "outfit=knit": {
+   "mean": -0.1054,
+   "sd": 0.1779,
+   "n": 13
+  },
+  "palette=purple": {
+   "mean": -0.1061,
+   "sd": 0.1463,
+   "n": 44
+  },
+  "theme=game-night": {
+   "mean": -0.1145,
+   "sd": 0.159,
+   "n": 16
+  },
+  "expression=smile": {
+   "mean": -0.1161,
+   "sd": 0.1468,
+   "n": 39
+  },
+  "theme=bookstore": {
+   "mean": -0.1173,
+   "sd": 0.2113,
+   "n": 7
+  },
+  "theme=cherry-night": {
+   "mean": -0.1175,
+   "sd": 0.2099,
+   "n": 11
+  },
+  "theme=rose-garden": {
+   "mean": -0.1239,
+   "sd": 0.1801,
+   "n": 11
+  },
+  "palette=pastel": {
+   "mean": -0.1396,
+   "sd": 0.1576,
    "n": 25
   },
   "eye_color=heterochromia": {
-   "mean": -0.1806,
-   "sd": 0.1887,
+   "mean": -0.1402,
+   "sd": 0.1908,
    "n": 12
   },
+  "theme=snowy-street": {
+   "mean": -0.172,
+   "sd": 0.1957,
+   "n": 9
+  },
+  "accessory=ribbon": {
+   "mean": -0.177,
+   "sd": 0.1579,
+   "n": 25
+  },
   "hair_color=chestnut": {
-   "mean": -0.1855,
-   "sd": 0.2008,
-   "n": 8
+   "mean": -0.2749,
+   "sd": 0.1882,
+   "n": 10
   }
  }
 }

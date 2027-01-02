@@ -77,7 +77,7 @@ FIXED = {
 
 
 # 夜の場面では昼の光を選ばない（矛盾した指示で絵が崩れるのを防ぐ）
-NIGHT = {"neon-crosswalk", "library-night", "station-platform", "winter-lights", "snowy-street", "starry-hill",
+NIGHT = {"neon-crosswalk", "library-night", "station-platform", "winter-lights", "neon-rain", "starry-hill",
          "neon-alley", "cherry-night", "hatsumode", "game-night", "moonlit-balcony", "konbini-night",
          "night-train", "planetarium", "lantern-forest"}
 NIGHT_LIGHTS = ["blue_hour", "neon", "candle", "moon"]
